@@ -2,7 +2,7 @@
 
 Pipeline ETL em Python que coleta quatro indicadores do mercado financeiro brasileiro em fontes públicas (CDI, IPCA, dólar PTAX e Ibovespa), trata e valida os dados contra fontes oficiais, grava tudo em CSVs organizados e alimenta um dashboard em Streamlit.
 
-> Case técnico do processo seletivo da Vêneto Family Office (2026). O uso de IA no desenvolvimento está descrito em [IA.md](IA.md).
+>  Case técnico de dados (2026). O uso de IA no desenvolvimento está descrito em [IA.md](IA.md).
 
 ---
 
